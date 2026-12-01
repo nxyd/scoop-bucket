@@ -1,12 +1,12 @@
 {
-    "version": "2.3.0",
+    "version": "2.3.1",
     "description": "豆包语音输入（独立版）：按住快捷键说话，松开自动输入到光标处",
     "homepage": "https://github.com/yc-2018/DoubaoVoiceIME",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yc-2018/DoubaoVoiceIME/releases/download/v2.3.0/DoubaoVoice.exe",
-            "hash": "25df4fbc5bf1bc56683f0f8912915f1aa51b8714b55146b982f56a334b7940ee"
+            "url": "https://github.com/yc-2018/DoubaoVoiceIME/releases/download/v2.3.1/DoubaoVoice.exe",
+            "hash": "863b7d2a9faebef1f93ec781eaf8efaff7bda9989160c5b800a6833703f0c555"
         }
     },
     "bin": "DoubaoVoice.exe",
