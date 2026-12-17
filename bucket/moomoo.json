@@ -1,12 +1,12 @@
 {
-    "version": "16.43.27908",
+    "version": "16.44.28008",
     "description": "Desktop trading platform for stocks, options, ETFs, and other securities",
     "homepage": "https://www.moomoo.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://softwaredownload.futustatic.com/moomoo_desktop_16.43.27908.exe#/dl.7z",
-            "hash": "f4b82c237c151b9a4b007f9e76394ed8a496c34fd5d9b2f40fc884bfce975d92"
+            "url": "https://softwaredownload.futustatic.com/moomoo_desktop_16.44.28008.exe#/dl.7z",
+            "hash": "5f66e5d96d72bfd0cd9f4bec0c00134cafbe6271f8d62135524c600cf5143669"
         }
     },
     "extract_dir": "$_10_",
