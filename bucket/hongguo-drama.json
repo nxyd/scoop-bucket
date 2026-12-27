@@ -1,12 +1,12 @@
 {
-    "version": "10.4.9",
+    "version": "10.5.3",
     "description": "红果短剧桌面版：三来源搜索、播放、下载与追剧",
     "homepage": "https://github.com/jackotom/hongguo-drama",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.4.9/hongguo-downloader-10.4.9-win-x64.exe",
-            "hash": "f5d1376fc111b992c07cfb00571ea339a6f03506b892ee001ca86b6688291223"
+            "url": "https://github.com/jackotom/hongguo-drama/releases/download/v10.5.3/hongguo-downloader-10.5.3-win-x64.exe",
+            "hash": "50576dfc80aabf7c24ed87d0f3f0d9ee1f6e8dae6f6468b6ec5ba0db5f1bc9cb"
         }
     },
     "installer": {
